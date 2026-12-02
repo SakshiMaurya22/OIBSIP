@@ -58,6 +58,22 @@ The Logistic Regression model produced 3,004 misclassified tweets in the test da
 
 ### Project Files
 - `Sentiment_Analysis.ipynb` – Complete Google Colab notebook.
+- ### Data Cleaning and Filtering
+
+- The original training dataset contained 74,682 records across four sentiment categories.
+- Missing tweet records were removed during data cleaning.
+- The `Irrelevant` sentiment category was excluded because this project focuses on three-class sentiment classification: Positive, Negative and Neutral.
+- After cleaning and filtering, 58,448 training records were used for model development.
+- The validation dataset contains 1,000 records, including 172 records labelled Irrelevant.
+
+### Final Training Dataset Distribution
+
+| Sentiment | Records |
+|---|---:|
+| Negative | 21,542 |
+| Positive | 19,530 |
+| Neutral | 17,376 |
+| **Total** | **58,448** |
 
 ### Conclusion
 This project demonstrates how NLP and machine learning can be applied to social media sentiment classification. It also compares two classification algorithms and examines their prediction errors.
